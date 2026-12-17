@@ -1,7 +1,11 @@
 name: Déploiement
 
 on: 
-  workflow_call:
+  workflow_dispatch:
+    inputs:
+      environment:
+        required: true
+        type: string
 
 jobs:
   deploiement:
@@ -9,4 +13,3 @@ jobs:
     steps:
       - name: Etat du déploiement
         run: echo "Déploiement réussi"
-    
